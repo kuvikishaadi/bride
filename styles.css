@@ -235,30 +235,30 @@ section { position: relative; padding: 96px 24px; text-align: center; }
 .event-inner:hover::before { opacity: 0.55; }
 .event-inner::after { background: linear-gradient(180deg, color-mix(in srgb, var(--ev-bg) 25%, transparent), color-mix(in srgb, var(--ev-deep) 88%, transparent) 82%); }
 .event-inner > * { position: relative; z-index: 1; }
-.event-index { position: absolute !important; top: 20px; right: 26px; font-family: var(--serif); font-style: italic; font-size: 44px; line-height: 1.2; color: color-mix(in srgb, var(--gold) 40%, transparent); }
+.event-index { position: absolute !important; top: 20px; right: 26px; font-family: var(--serif); font-style: italic; font-size: 38px; line-height: 1.2; color: color-mix(in srgb, var(--gold) 40%, transparent); }
 /* Room on the right so long titles wrap before the corner number. */
 .event-inner h3 { padding-right: 56px;
-  margin: 0; font-family: var(--serif); font-size: clamp(30px, 3.6vw, 42px); font-weight: 500; color: var(--ivory); }
-.event-note { margin: 0; font-family: var(--serif); font-size: 17px; font-style: italic; color: color-mix(in srgb, var(--ivory) 72%, transparent); }
+  margin: 0; font-family: var(--serif); font-size: clamp(26px, 3vw, 36px); font-weight: 500; color: var(--ivory); }
+.event-note { margin: 0; font-family: var(--serif); font-size: 15px; font-style: italic; color: color-mix(in srgb, var(--ivory) 72%, transparent); }
 .event-when {
   display: flex; flex-wrap: wrap; align-items: baseline; gap: 16px; margin-top: 12px; padding-top: 16px;
   border-top: 1px solid color-mix(in srgb, var(--gold) 35%, transparent);
-  font-family: var(--sans); font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: color-mix(in srgb, var(--ivory) 80%, transparent);
+  font-family: var(--sans); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: color-mix(in srgb, var(--ivory) 80%, transparent);
 }
 .event-time { font-weight: 600; color: var(--gold); }
 /* Wedding day: full-width card with the timings in a row. */
 .event-card--wide { grid-column: 1 / -1; }
 .event-timeline {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 14px 20px; list-style: none; margin: 0; padding: 0;
-  font-family: var(--sans); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: color-mix(in srgb, var(--ivory) 80%, transparent);
+  font-family: var(--sans); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: color-mix(in srgb, var(--ivory) 80%, transparent);
 }
 .event-timeline li { display: flex; flex-direction: column; gap: 5px; }
-.event-timeline .event-time { font-size: 12px; }
+.event-timeline .event-time { font-size: 11px; }
 .event-when:has(+ .event-timeline) { padding-bottom: 2px; }
 /* Venue line under the date, or under each timing when they differ. */
 .event-venue {
   display: flex; align-items: flex-start; gap: 9px; margin: 0;
-  font-family: var(--serif); font-size: 16px; font-style: italic; line-height: 1.35;
+  font-family: var(--serif); font-size: 14.5px; font-style: italic; line-height: 1.35;
   letter-spacing: 0; text-transform: none; color: color-mix(in srgb, var(--ivory) 75%, transparent);
 }
 .event-venue b { font-style: normal; font-weight: 600; color: var(--ivory); }
@@ -267,7 +267,7 @@ section { position: relative; padding: 96px 24px; text-align: center; }
 a.event-venue { position: relative; z-index: 2; text-decoration: none; align-self: flex-start; }
 .event-map {
   display: inline-block; margin-left: 6px; padding: 1px 7px; border: 1px solid color-mix(in srgb, var(--gold) 60%, transparent); border-radius: 999px;
-  font-family: var(--sans); font-style: normal; font-size: 10px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+  font-family: var(--sans); font-style: normal; font-size: 9px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
   color: var(--gold-light); vertical-align: 2px; white-space: nowrap; transition: background 0.25s, color 0.25s;
 }
 a.event-venue:hover .event-map, a.event-venue:focus-visible .event-map { background: var(--gold); color: var(--band-dark); }
